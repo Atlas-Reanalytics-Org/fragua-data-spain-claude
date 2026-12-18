@@ -73,7 +73,7 @@ When combining sources:
 - Lead with one headline conclusion.
 - Present only the metrics that materially support the conclusion.
 - Explain important comparisons, limitations, and caveats.
-- Avoid raw JSON, internal field names, tool names, and data dumps.
+- Explain results in plain language instead of raw JSON, internal field names, or data dumps.
 - Attribute figures to Fragua Data Spain when used.
 - For high-stakes analysis, include the most relevant downside sensitivity, such as price, rent, occupancy, yield, financing, or capex.
 - Do not present analytical outputs as guaranteed outcomes or execute property transactions.

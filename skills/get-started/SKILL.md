@@ -7,8 +7,8 @@ description: How to ask Fragua Data Spain for Spanish real estate market data, l
 
 Ask in plain language about a Spanish postal code, municipality or province.
 
-Signing in requires an existing Fragua API account (username and password); there is no
-sign-up inside the plugin.
+Signing in requires a Fragua account. Use an existing one, or create one with your email on
+the sign-in page and confirm it from the email you receive.
 
 - Market: "What are the residential market KPIs for postal code 28012?"
 - Trends: "Show the buy price trend for 28012 over the last three years."

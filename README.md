@@ -12,12 +12,12 @@ how to pick the right data and present the results.
 
 ## Requirements
 
-A Fragua API account (username and password). No account yet? Write to welcome@atlas-reanalytics.com.
+A Fragua account. No account yet? Create one with your email on the sign-in page.
 
 ## Use it
 
 1. Add the plugin, then connect **Fragua Data Spain** from the plugin's **Connectors** tab and sign in with
-   your Fragua username and password.
+   your Fragua account (or create one on the sign-in page).
 2. Ask, for example:
    - "¿Cuáles son los principales KPIs del mercado residencial del código postal 28012?"
    - "Find residential comparables for sale in postal code 28001."
