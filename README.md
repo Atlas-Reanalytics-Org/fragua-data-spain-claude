@@ -16,9 +16,11 @@ A Fragua account. No account yet? Create one with your email on the sign-in page
 
 ## Use it
 
-1. Add the plugin, then connect **Fragua Data Spain** from the plugin's **Connectors** tab and sign in with
-   your Fragua account (or create one on the sign-in page).
-2. Ask, for example:
+1. Connect the connector first: **Customize › Connectors** (Spanish UI: **Personalizar › Conectores**) →
+   **Fragua Data Spain** → **Connect**, and sign in with your Fragua account (or create one on the sign-in
+   page; every account has a free monthly allowance).
+2. Then add the plugin. It uses that connection.
+3. Ask, for example:
    - "¿Cuáles son los principales KPIs del mercado residencial del código postal 28012?"
    - "Find residential comparables for sale in postal code 28001."
    - "How has the asking price per m² changed in 28004 over the last three years?"
@@ -33,6 +35,14 @@ claude plugin install fragua-data-spain@atlas-reanalytics-spain
 
 Then run `/mcp`, select **fragua-data-spain** and sign in. Port `4322` must be free on your computer while
 you sign in.
+
+### Switch Fragua account
+
+To use another Fragua account or create a new one: disconnect **Fragua Data Spain** in
+**Customize › Connectors**, open https://atlas-reanalytics.eu.auth0.com/v2/logout in the same browser to
+end the Fragua session, then **Connect** again and sign in.
+
+Usage and plan: https://api-dashboard.atlas-reanalytics.com
 
 ## Data and privacy
 
