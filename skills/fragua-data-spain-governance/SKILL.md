@@ -1,6 +1,6 @@
 ---
 name: fragua-data-spain-governance
-description: Guides Spanish real-estate analyses using Fragua Data Spain, including valuations, comparables, cadastre, market metrics, demographics, demand, land developments, senior living, flex living, PBSA, and buyer profiles. Use when the user requests Spanish property-market evidence or investment analysis covered by Fragua Data Spain.
+description: 'Answers questions about real estate in Spain with Fragua Data Spain: sale prices and rents, €/m², comparable listings (comps), property valuations, yields, supply and demand, cadastre, demographics, flex living, senior living and student housing (PBSA). Also covers interest rates from Banco de España and official statistics from INE. Use when the user asks, for example, "how much is a flat in Malasaña?", "precio del alquiler en 28012", "comps near Calle de Alcalá" or "evolución del Euríbor". Not for property outside Spain.'
 ---
 
 # Fragua Data Spain Governance
@@ -20,6 +20,12 @@ Fragua Data Spain may provide:
 - Flex living, built-to-rent, senior living, and PBSA analytics
 
 Use only capabilities relevant to the user’s request.
+
+## Official statistics
+
+- Use Fragua data first for a specific area. Use Banco de España for interest rates and mortgage lending, and INE for official statistics.
+- Cite Banco de España or INE for their figures, not Fragua Data Spain.
+- MIR figures are medical residents in training, not the yearly intake of new places.
 
 ## Account usage questions
 

@@ -16,10 +16,9 @@ A Fragua account. No account yet? Create one with your email on the sign-in page
 
 ## Use it
 
-1. Connect the connector first: **Customize › Connectors** (Spanish UI: **Personalizar › Conectores**) →
-   **Fragua Data Spain** → **Connect**, and sign in with your Fragua account (or create one on the sign-in
-   page; every account has a free monthly allowance).
-2. Then add the plugin. It uses that connection.
+1. Add the plugin.
+2. Connect **Fragua Data Spain** and sign in with your Fragua account (or create one on the sign-in page;
+   every account has a free monthly allowance).
 3. Ask, for example:
    - "¿Cuáles son los principales KPIs del mercado residencial del código postal 28012?"
    - "Find residential comparables for sale in postal code 28001."
