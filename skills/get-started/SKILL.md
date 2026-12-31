@@ -10,12 +10,12 @@ Ask in plain language about a Spanish postal code, municipality or province.
 Signing in requires a Fragua account. Use an existing one, or create one with your email on
 the sign-in page and confirm it from the email you receive.
 
-## Connect first
+## Connect
 
 If the Fragua Data Spain tools are not available in the conversation, tell the user to connect
-the connector first: Customize › Connectors (Spanish UI: Personalizar › Conectores) →
+Fragua Data Spain: Customize › Connectors (Spanish UI: Personalizar › Conectores) →
 Fragua Data Spain → Connect, then sign in with their Fragua account or create one from the
-sign-in page. Every account has a free monthly allowance. The plugin then uses that connection.
+sign-in page. Every account has a free monthly allowance.
 
 ## Switch Fragua account
 
